@@ -1,8 +1,86 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-24",
-  "note": "장보기 앱 기본 영수증 자료. 실제 받은 영수증 7장을 날짜와 금액 그대로 옮겨 두었다. 새 영수증은 같은 items 형식으로 이 목록에 추가하면 앱에 바로 나타난다.",
+  "updatedAt": "2026-12-08",
+  "note": "장보기 앱 기본 영수증 자료. 실제 받은 영수증 10장을 날짜와 금액 그대로 옮겨 두었다. 새 영수증은 같은 items 형식으로 이 목록에 추가하면 앱에 바로 나타난다.",
   "receipts": [
+    {
+      "id": "r-20261207-traders-1609",
+      "date": "2026-12-07",
+      "store": "트레이더스 홀세일 클럽 하남점",
+      "items": [
+        {
+          "name": "불고기 피자",
+          "category": "식품",
+          "qty": 1,
+          "price": 18800,
+          "amount": 18800
+        }
+      ],
+      "subtotal": 18800,
+      "discount": 0,
+      "total": 18800,
+      "memo": "",
+      "sample": false
+    },
+    {
+      "id": "r-20261207-traders-1604",
+      "date": "2026-12-07",
+      "store": "트레이더스 홀세일 클럽 하남점",
+      "items": [
+        {
+          "name": "쉬림프케이크 960g/팩",
+          "category": "정육/수산",
+          "qty": 1,
+          "price": 22980,
+          "amount": 22980
+        },
+        {
+          "name": "참치 뱃살회(특)",
+          "category": "정육/수산",
+          "qty": 1,
+          "price": 34800,
+          "amount": 34800
+        },
+        {
+          "name": "이판란 60구(특란)",
+          "category": "식품",
+          "qty": 1,
+          "price": 14980,
+          "amount": 14980
+        }
+      ],
+      "subtotal": 72760,
+      "discount": 10000,
+      "total": 62760,
+      "memo": "",
+      "sample": false
+    },
+    {
+      "id": "r-20261207-uniqlo",
+      "date": "2026-12-07",
+      "store": "유니클로 스타필드 하남점",
+      "items": [
+        {
+          "name": "웜보아스웨트팬츠",
+          "category": "기타",
+          "qty": 1,
+          "price": 39900,
+          "amount": 39900
+        },
+        {
+          "name": "Shopping bag",
+          "category": "기타",
+          "qty": 1,
+          "price": 100,
+          "amount": 100
+        }
+      ],
+      "subtotal": 40000,
+      "discount": 0,
+      "total": 40000,
+      "memo": "",
+      "sample": false
+    },
     {
       "id": "r-20261119-oneplus",
       "date": "2026-11-19",
